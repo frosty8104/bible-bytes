@@ -1,0 +1,116 @@
+body {
+    background: #ffffff;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+}
+h1 {
+    font-size: 2em;
+}
+h2 {
+    font-family: 'Lora', serif;
+    font-size: 1.5em;
+}
+h4 {
+    font-family: 'Lora', serif;
+    font-size: 1em;
+    text-decoration: underline;
+}
+p {
+    font-size: 1em;
+    font-style: italic;
+}
+span {
+    font-size: 0.7em; 
+    font-style: normal;
+    padding: 0 5px;
+}
+main span:nth-child(1),
+main span:nth-child(2),
+main span:nth-child(3),
+main span:nth-child(10),
+main span:nth-child(12),
+main span:nth-child(13),
+main span:nth-child(14),
+main span:nth-child(25),
+main span:nth-child(32),
+main span:nth-child(37) {
+    color: #008080;
+}
+main span:nth-child(4),
+main span:nth-child(19),
+main span:nth-child(20),
+main span:nth-child(22) {
+    color: #ffffff;
+    text-shadow: 1px 1px #000000;
+}
+main span:nth-child(5) {
+    color: #008000;
+}
+main span:nth-child(6),
+main span:nth-child(7),
+main span:nth-child(11) {
+    color: #00ffff;
+    text-shadow: 1px 1px #000000;
+}
+main span:nth-child(8),
+main span:nth-child(23),
+main span:nth-child(24),
+main span:nth-child(27),
+main span:nth-child(29),
+main span:nth-child(30) {
+    color: #000080;
+}
+main span:nth-child(9),
+main span:nth-child(34),
+main span:nth-child(53) {
+    color: #00ff00;
+    text-shadow: 1px 1px #000000;
+}
+main span:nth-child(15),
+main span:nth-child(16),
+main span:nth-child(17),
+main span:nth-child(18),
+main span:nth-child(41),
+main span:nth-child(42),
+main span:nth-child(47),
+main span:nth-child(49),
+main span:nth-child(55) {
+    color: #0000ff;
+}
+main span:nth-child(21) {
+    font-weight: bold;
+}
+main span:nth-child(26),
+main span:nth-child(31) {
+    color: #808080;
+}
+main span:nth-child(28) {
+    color: #800000;
+}
+main span:nth-child(33),
+main span:nth-child(35),
+main span:nth-child(51),
+main span:nth-child(57) {
+    color: #c0c0c0;
+    text-shadow: 1px 1px #000000;
+}
+main span:nth-child(36),
+main span:nth-child(45),
+main span:nth-child(46) {
+    color: #ffd700;
+}
+main span:nth-child(38) {
+    color: #800080;
+}
+main span:nth-child(39),
+main span:nth-child(40) {
+    color: #ff0000;
+}
+main span:nth-child(43) {
+    color: #808000;
+}
+main span:nth-child(44),
+main span:nth-child(48),
+main span:nth-child(50) {
+    color: #ff00ff;
+}
