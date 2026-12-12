@@ -1,0 +1,88 @@
+body {
+    font-size: 16px;
+}
+header,
+footer,
+main {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+ul {
+    padding: 0;
+}
+li {
+    list-style: none;
+}
+h1 {
+    font-size: 2em;
+}
+h2 {
+    font-size: 1.25em;
+}
+/* HEADER */
+nav {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+}
+nav ul {
+    padding: 0 0 0 10%;
+}
+nav ul li {
+    width: 100%;
+}
+nav ul li a {
+    color: #808080;
+    font-size: 1em;
+    padding: 0 5% 0 0;
+    text-decoration: none;  
+}
+/* MAIN */
+section {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    width: 90%;
+}
+.gen, .exo,
+.levi, .numb,
+.deut, .josh,
+.judge, .ruth,
+.sam-1, .sam-2,
+.king-1, .king-2,
+.chron-1, .chron-2,
+.ezra, .neh,
+.es, .job,
+.psalm, .prov,
+.ecc, .song,
+.isa, .jer,
+.hez, .lam,
+.eze, .dan,
+.hos, .jo,
+.am,  .obad,
+.jon, .mic,
+.nah, .hab,
+.zep, .hag,
+.zech, .ma {
+    width: 45%;
+}
+h1 {
+    font-size: 2em;
+}
+h2 {
+    font-size: 1.25em;
+}
+h1,
+h2,
+p {
+    padding-left: 5%;
+}
+p {
+    width: 100%;
+}
+.noah {
+    color: #05bbcc;
+}
